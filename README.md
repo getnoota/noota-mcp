@@ -78,3 +78,5 @@ Connect AI assistants (Claude, ChatGPT, and Gemini) to your Noota meeting record
 - **Enterprise Sovereign France:** Hosted in France on Scaleway (Paris) and Bleu, SecNumCloud-compatible
 
 [Website](https://www.noota.io) · [Bot-Free Desktop App](https://www.noota.io/desktop-app) · [Help Center](https://helpcenter.noota.io/en) · [Trust Center](https://trust.noota.io)
+
+<!-- Noota MCP Server -->
