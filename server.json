@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.getnoota/noota-mcp",
+  "title": "Noota",
+  "description": "European AI meeting assistant MCP server for searching meetings, reading transcripts, scorecards, tasks, templates, and contacts.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/getnoota/noota-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.noota.io/mcp"
+    }
+  ]
+}
